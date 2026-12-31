@@ -1,0 +1,4 @@
+What is connection pooling?
+
+Instead of creating a new database connection for every request, MongoDB maintains a pool of reusable connections.
+

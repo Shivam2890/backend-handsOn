@@ -1,0 +1,22 @@
+Middleware is a function that executes during the request-response cycle. It can access the request and response objects and either pass control to the next middleware or send a response.
+
+1. What is MongoDB?
+MongoDB is a NoSQL, document-oriented database used to store application data.
+
+Unlike relational databases such as MySQL, MongoDB stores data in flexible, JSON-like documents called BSON documents.
+
+- Schema: Defines the structure of your documents, including fields, data types, and validation rules.
+- Model: Provides an interface to interact with a MongoDB collection, such as creating, finding, updating, and deleting documents.
+
+
+By default, findByIdAndUpdate() returns the document from before the update.
+{ new: true, runValidators: true }
+- new: true → Returns the updated document.
+- runValidators: true → Applies schema validation during the update.
+
+A centralized error-handling middleware is one place in Express that formats errors into consistent HTTP responses. Instead of each controller catching errors and sending its own response, controllers pass errors to Express, and this middleware handles them.
+
+async handler -> utils
+nodemailer
+
+

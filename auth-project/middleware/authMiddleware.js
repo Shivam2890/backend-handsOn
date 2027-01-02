@@ -14,6 +14,7 @@ const verifyToken = async (req, res, next) => {
     try {
         const decode = jwt.verify(token, process.env.JWT_SECRET)
         req.user = decode
+        // console.log(req.user, 'verified user')
         next()
     } catch (err) {
         return res.status(401).json({ message: 'Invalid or expired token' })
